@@ -1,0 +1,10 @@
+# Staging Environment Configuration
+# Inherits from base config.yaml, overrides specific values
+
+base_url: "https://demoqa.com"  # Update if staging URL differs
+
+browser:
+  headless: true  # Typically headless in CI
+
+timeouts:
+  explicit_wait: 15  # More lenient for slower environments

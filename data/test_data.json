@@ -1,0 +1,44 @@
+{
+    "users": {
+        "valid_user": {
+            "username": "PythonSelenium",
+            "password": "Password!1",
+            "description": "Primary test user for book store"
+        },
+        "invalid_user": {
+            "username": "invalid@test.com",
+            "password": "wrongpassword",
+            "description": "User for negative login tests"
+        },
+        "empty_user": {
+            "username": "",
+            "password": "",
+            "description": "For empty field validation tests"
+        }
+    },
+    "books": {
+        "sample_book": {
+            "title": "Git Pocket Guide",
+            "author": "Richard E. Silverman",
+            "isbn": "9781449325862"
+        }
+    },
+    "forms": {
+        "sample_form": {
+            "first_name": "John",
+            "last_name": "Doe",
+            "email": "john.doe@example.com"
+        }
+    },
+    "elements": {
+        "test_text": "Sample text for testing",
+        "test_number": 12345
+    },
+    "api": {
+        "base_url": "https://demoqa.com",
+        "endpoints": {
+            "books": "/BookStore/v1/Books",
+            "user": "/Account/v1/User"
+        }
+    }
+}

@@ -1,0 +1,10 @@
+# Development Environment Configuration
+# Inherits from base config.yaml, overrides specific values
+
+base_url: "https://demoqa.com"
+
+browser:
+  headless: false
+
+timeouts:
+  explicit_wait: 10

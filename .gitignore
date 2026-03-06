@@ -1,0 +1,39 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# pytest
+.pytest_cache/
+
+# Allure results (regenerated on each run)
+reports/allure-results/
+
+# Screenshots from test failures
+reports/screenshots/
+
+# Log files
+reports/logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright MCP
+.playwright-mcp/
+
+# Environment variables
+.env
+.env.local

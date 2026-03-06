@@ -1,0 +1,33 @@
+# Base Configuration for Selenium Test Framework
+
+base_url: "https://demoqa.com"
+
+browser:
+  default: "chrome"
+  headless: false
+  window_size:
+    width: 1920
+    height: 1080
+
+timeouts:
+  implicit_wait: 0  # Explicit waits only
+  explicit_wait: 10
+  page_load: 30
+  element_retry: 3
+
+screenshots:
+  on_failure: true
+  directory: "reports/screenshots"
+
+reporting:
+  allure_results: "reports/allure-results"
+
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file_enabled: true
+  directory: "reports/logs"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+
+retry:
+  max_attempts: 3
+  delay_seconds: 1
